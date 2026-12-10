@@ -22,7 +22,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           # pytest-homeassistant-custom-component pins numpy==1.26.0, which
           # has no Python 3.13 wheel.
