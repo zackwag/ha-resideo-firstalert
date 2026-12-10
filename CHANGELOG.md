@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.3.1](https://github.com/zackwag/ha-resideo-firstalert/compare/v2.3.0...v2.3.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** bump pyresideo-firstalert from 1.1.0 to 1.3.3 ([#50](https://github.com/zackwag/ha-resideo-firstalert/issues/50)) ([e377b02](https://github.com/zackwag/ha-resideo-firstalert/commit/e377b026f7186bb32b6b588351c7a4dc5728bff5))
+
 ## [2.3.0](https://github.com/zackwag/ha-resideo-firstalert/compare/v2.2.1...v2.3.0) (2026-09-17)
 
 

@@ -14,5 +14,5 @@
     "pyresideo-firstalert==1.3.3",
     "python-dateutil>=2.8.2"
   ],
-  "version": "2.3.0"
+  "version": "2.3.1"
 }
