@@ -1,4 +1,5 @@
-pyresideo-firstalert==1.1.0
+# Runtime requirements come from custom_components/resideo_firstalert/manifest.json,
+# the pin Home Assistant installs. CI installs them alongside this file.
 pytest>=8.0.0
 aioresponses>=0.7.6
 # aioresponses 0.7.9 doesn't yet support aiohttp's newer ClientResponse signature.

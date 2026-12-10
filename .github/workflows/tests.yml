@@ -20,8 +20,9 @@ jobs:
           # has no Python 3.13 wheel.
           python-version: "3.12"
 
+      # Runtime requirements come from manifest.json, the pin Home Assistant installs.
       - name: Install test dependencies
-        run: pip install -r requirements-test.txt
+        run: jq -r '.requirements[]' custom_components/resideo_firstalert/manifest.json | xargs pip install -r requirements-test.txt
 
       - name: Run tests
         run: PYTHONPATH=custom_components python -m pytest tests/ -v
