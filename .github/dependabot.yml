@@ -1,0 +1,14 @@
+version: 2
+updates:
+  # Minor and patch updates are grouped, so a week's updates run CI once
+  # rather than once per action. Major updates still get their own PR.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "ci"
+      include: "scope"
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
